@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Контакти</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+
+            /* ФОН */
+            background: url("images/bit.jpeg") no-repeat center center fixed;
+            background-size: cover;
+            color: white;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Меню */
+        nav {
+            position: absolute;
+            top: 0;
+            width: 100%;
+            background: rgba(0, 60, 0, 0.6);
+            padding: 15px;
+            backdrop-filter: blur(4px);
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 15px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #d4ffd4;
+            text-shadow: 0 0 5px white;
+        }
+
+        /* Контейнер */
+        .container {
+            text-align: center;
+            background: rgba(0, 100, 0, 0.3);
+            padding: 40px;
+            border-radius: 15px;
+            max-width: 600px;
+        }
+
+        h1 {
+            font-size: 50px;
+            text-shadow: 0 0 10px rgba(0,0,0,0.5);
+            margin-bottom: 30px;
+        }
+
+        p {
+            font-size: 22px;
+            margin: 20px 0;
+        }
+
+        a.contact-link {
+            color: #d4ffd4;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a.contact-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Меню -->
+<nav>
+    <a href="index.html">Головна</a>
+    <a href="resume.html">Резюме</a>
+    <a href="portfolio.html">Портфоліо</a>
+    <a href="contacts.html">Контакти</a>
+    <a href="form.html">Форма заявки</a>
+</nav>
+
+<!-- Основний контент -->
+<div class="container">
+    <h2>Контакти</h2>
+<ol>
+    <h3>
+        Telegram: <a href="https://t.me/Tbshnik322" target="_blank" class="contact-link">📨 @Tbshnik322</a>
+    </h3>
+    <h3>
+        Номер телефону: <a href="tel:+38068666322" class="contact-link">+38068666322</a>
+    </h3>
+</ol>
+
+<h2>Місцезнаходження</h2>
+<p>Адреса: вулиця Привокзальна, 38, Вінниця, Вінницька область, 21000</p>
+
+<div style="margin-top: 20px; text-align:center;">
+    <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2575.123456789!2d28.476123!3d49.232123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x472dd123456789ab%3A0xabcdef1234567890!2z0JjQsNC70YzQvdC-0LPQvtCz0YDRgdC40L3QsNGPINGB0LrQuNC5INCe0L7QstCw0YbQuNGP!5e0!3m2!1suk!2sua!4v1700000000000" 
+        width="100%" 
+        height="350" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</div>

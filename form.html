@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Форма заявки</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+
+            /* ФОН */
+            background: url("images/bit.jpeg") no-repeat center center fixed;
+            background-size: cover;
+            color: white;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Меню */
+        nav {
+            position: absolute;
+            top: 0;
+            width: 100%;
+            background: rgba(0, 60, 0, 0.6);
+            padding: 15px;
+            backdrop-filter: blur(4px);
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 15px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #d4ffd4;
+            text-shadow: 0 0 5px white;
+        }
+
+        /* Контейнер */
+        .container {
+            text-align: center;
+            background: rgba(0, 100, 0, 0.3);
+            padding: 40px;
+            border-radius: 15px;
+            max-width: 600px;
+        }
+
+        h1 {
+            font-size: 50px;
+            text-shadow: 0 0 10px rgba(0,0,0,0.5);
+            margin-bottom: 30px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        input, textarea {
+            padding: 12px;
+            border-radius: 8px;
+            border: none;
+            font-size: 18px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        button {
+            padding: 15px;
+            font-size: 20px;
+            border-radius: 8px;
+            border: none;
+            background: white;
+            color: #2e8b57;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #d4ffd4;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Меню -->
+<nav>
+    <a href="index.html">Головна</a>
+    <a href="resume.html">Резюме</a>
+    <a href="portfolio.html">Портфоліо</a>
+    <a href="contacts.html">Контакти</a>
+    <a href="form.html">Форма заявки</a>
+</nav>
+
+<!-- Основний контент -->
+<div class="container">
+    <h1>Форма заявки</h1>
+
+    <form action="#" method="post">
+        <input type="text" name="name" placeholder="Ваше ім’я" required>
+        <input type="email" name="email" placeholder="Ваш email" required>
+        <textarea name="message" placeholder="Ваше повідомлення" required></textarea>
+        <button type="submit">Відправити</button>
+    </form>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Портфоліо</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+
+            /* ЗАДНІЙ ФОН */
+            background: url("images/bit.jpeg") no-repeat center center fixed;
+            background-size: cover;
+            color: white;
+
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            padding-top: 80px; /* щоб не перекривало меню */
+        }
+
+        /* Верхнє меню */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(0, 60, 0, 0.6);
+            padding: 15px;
+            backdrop-filter: blur(4px);
+            text-align: center;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 15px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #d4ffd4;
+            text-shadow: 0 0 5px white;
+        }
+
+        /* Контейнер контенту */
+        .container {
+            text-align: center;
+            background: rgba(0, 100, 0, 0.3);
+            padding: 40px;
+            border-radius: 15px;
+            max-width: 900px;
+        }
+
+        h1 {
+            font-size: 50px;
+            text-shadow: 0 0 10px rgba(0,0,0,0.5);
+            margin-bottom: 30px;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .gallery img {
+            width: 250px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 3px solid white;
+            transition: transform 0.3s;
+            cursor: pointer;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Меню -->
+<nav>
+    <a href="index.html">Головна</a>
+    <a href="resume.html">Резюме</a>
+    <a href="portfolio.html">Портфоліо</a>
+    <a href="contacts.html">Контакти</a>
+    <a href="form.html">Форма заявки</a>
+</nav>
+
+<!-- Основний контент -->
+<div class="container">
+    <h1> Портфоліо</h1>
+
+    <p>Нижче представлені мої перші роботи у Front-end:</p>
+
+    <div class="gallery">
+    <a href="images/1.jpg" target="_blank"><img src="images/1.jpg" alt="Робота 1"></a>
+    <a href="images/2.jpg" target="_blank"><img src="images/2.jpg" alt="Робота 2"></a>
+    <a href="images/3.jpg" target="_blank"><img src="images/3.jpg" alt="Робота 3"></a>
+    <a href="images/4.jpg" target="_blank"><img src="images/4.jpg" alt="Робота 4"></a>
+</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Резюме</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+
+            background: url("images/bit.jpeg") no-repeat center center fixed;
+            background-size: cover;
+            color: white;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        nav {
+            position: absolute;
+            top: 0;
+            width: 100%;
+            background: rgba(0, 60, 0, 0.6);
+            padding: 15px;
+            text-align: center;
+            backdrop-filter: blur(4px);
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #d4ffd4;
+        }
+
+        .container {
+            background: rgba(0, 100, 0, 0.35);
+            padding: 40px;
+            border-radius: 15px;
+            max-width: 700px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 40px;
+        }
+
+        h2 {
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+            padding-bottom: 5px;
+            margin-top: 25px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        table, td, th {
+            border: 1px solid rgba(255,255,255,0.4);
+        }
+
+        td, th {
+            padding: 10px;
+            text-align: left;
+        }
+
+        .portfolio-preview img {
+            width: 200px;
+            border-radius: 10px;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+        .portfolio-preview img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 10px white;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Головна</a>
+    <a href="resume.html">Резюме</a>
+    <a href="portfolio.html" target="_blank">Портфоліо</a>
+    <a href="contacts.html" target="_blank">Контакти</a>
+    <a href="form.html" target="_blank">Форма заявки</a>
+</nav>
+
+<div class="container">
+    <h1>Резюме</h1>
+
+    <h2>Професійні вміння</h2>
+    <ol>
+        <li>Базові знання HTML</li>
+        <li>Початковий рівень CSS</li>
+        <li>Створення простих статичних сайтів</li>
+        <li>Робота зі структурою вебсторінок</li>
+    </ol>
+
+    <h2>Досвід роботи</h2>
+    <ol>
+        <li>Навчальні проєкти під час вивчення фронтенду</li>
+        <li>Комерційного досвіду поки немає</li>
+    </ol>
+
+    <h2>Освіта</h2>
+
+    <table>
+        <tr>
+            <th>Навчальний заклад</th>
+            <th>Статус</th>
+        </tr>
+        <tr>
+            <td>Самостійне вивчення веб-розробки</td>
+            <td>Починаю навчатися</td>
+        </tr>
+    </table>
+
+    <h2>Портфоліо</h2>
+    <p>Переглянути мої роботи можна тут:</p>
+
+    <div class="portfolio-preview">
+        <a href="portfolio.html" target="_blank">
+            <img src="images/1.jpg" alt="Моє портфоліо">
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>

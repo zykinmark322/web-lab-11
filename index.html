@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>golovna322</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+
+            /* ЗАДНІЙ ФОН — твій файл bit.jpeg */
+            background: url("images/bit.jpeg") no-repeat center center fixed;
+            background-size: cover; /* фон на весь екран */
+            color: white;
+
+            /* Центрування контенту по вертикалі і горизонталі */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Верхнє меню */
+        nav {
+            position: absolute;
+            top: 0;
+            width: 100%;
+            background: rgba(0, 60, 0, 0.6);
+            padding: 15px;
+            backdrop-filter: blur(4px);
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 15px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #d4ffd4;
+            text-shadow: 0 0 5px white;
+        }
+
+        /* Контейнер контенту */
+        .container {
+            text-align: center;
+            background: rgba(0, 100, 0, 0.3);
+            padding: 40px;
+            border-radius: 15px;
+        }
+
+        h1 {
+            font-size: 50px;
+            text-shadow: 0 0 10px rgba(0,0,0,0.5);
+        }
+
+        p {
+            font-size: 22px;
+            max-width: 600px;
+            margin: 20px auto;
+        }
+
+        /* Кнопка */
+        .btn {
+            background: white;
+            color: #2e8b57;
+            padding: 12px 25px;
+            font-size: 20px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #d4ffd4;
+        }
+
+        /* Фото */
+        .profile-img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 4px solid white;
+            object-fit: cover;
+            margin-top: 20px;
+        }
+
+        /* Посилання на соцмережу */
+        .social {
+            margin-top: 15px;
+            font-size: 20px;
+        }
+
+        .social a {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .social a:hover {
+            color: #d4ffd4;
+            text-shadow: 0 0 5px white;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Меню -->
+<nav>
+    <a href="index.html">Головна</a>
+    <a href="resume.html">Резюме</a>
+    <a href="portfolio.html">Портфоліо</a>
+    <a href="contacts.html">Контакти</a>
+    <a href="form.html">Форма заявки</a>
+</nav>
+
+<!-- Основний контент -->
+<div class="container">
+    <h1>я чел</h1>
+
+    <!-- Твоє фото -->
+    <img src="images/pain.jpg" alt="Моє фото" class="profile-img">
+
+    <!-- Посилання на Telegram -->
+    <div class="social">
+        <a href="https://t.me/Tbshnik322" target="_blank">📨 @Tbshnik322</a>
+    </div>
+
+    <p>Привіт. Я учень і починаю вчити Front-end розробку. Це типу щось проекту</p>
+
+    <button class="btn" onclick="location.href='portfolio.html'">Перейти до портфоліо</button>
+</div>
+
+</body>
+</html>
